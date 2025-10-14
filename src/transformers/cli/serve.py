@@ -342,7 +342,7 @@ class TimedModel:
         return not hasattr(self, "model") or self.model is None
 
 
-class serve:
+class Serve:
     # Defining a class to help with internal state but in practice it's just a method to call
     # TODO: refactor into a proper module with helpers + 1 main method
     def __init__(
